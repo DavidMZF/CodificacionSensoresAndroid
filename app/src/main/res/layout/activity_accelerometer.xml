@@ -5,49 +5,55 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#FFFFFF"
-    android:gravity="center"
     android:orientation="vertical"
     tools:context=".AccelerometerActivity">
 
-    <ImageView
-        android:id="@+id/img_pasos"
+    <include
+        layout="@layout/barra_superior"
         android:layout_width="match_parent"
-        android:layout_height="200dp"
-        android:src="@android:drawable/ic_menu_compass" />
+        android:layout_height="?attr/actionBarSize" />
 
-    <TextView
-        android:id="@+id/txt_titulo"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1"
         android:gravity="center"
-        android:padding="8dp"
-        android:text="Contador de pasos"
-        android:textColor="#000000"
-        android:textSize="26sp" />
+        android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/txt_pasos"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:padding="8dp"
-        android:text="Esperando sensor ..."
-        android:textColor="#000000"
-        android:textSize="22sp" />
+        <ImageView
+            android:id="@+id/img_pasos"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@android:drawable/ic_menu_compass" />
 
-    <TextView
-        android:id="@+id/txt_estado"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:padding="8dp"
-        android:text="Estado"
-        android:textColor="#000000"
-        android:textSize="18sp" />
+        <TextView
+            android:id="@+id/txt_titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Contador de pasos"
+            android:textColor="#000000"
+            android:textSize="26sp" />
 
-    <Button
-        android:id="@+id/btn_regresar"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Regresar" />
+        <TextView
+            android:id="@+id/txt_pasos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Esperando sensor ..."
+            android:textColor="#000000"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/txt_estado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Estado"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+    </LinearLayout>
 </LinearLayout>
